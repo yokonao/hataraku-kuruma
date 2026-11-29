@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1 - 2026-11-29
+
+### Security
+
+- Built with Go 1.27.4. Since v0.3.0 (Go 1.27.2), Go 1.27.3 and 1.27.4 include security fixes to cgo, the `go` command, the compiler, the linker, and the `crypto/x509` and `net/http` packages.
+
 ## v0.3.0 - 2026-10-17
 
 ### Changed
